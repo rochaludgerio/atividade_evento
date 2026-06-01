@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="maui_evento/maui_evento.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
